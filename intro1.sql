@@ -1,0 +1,6 @@
+--SELECT * FROM delivery_data where customer_id in(10130,10271,10207);
+--select *from delivery_data where delivery_id in('D00137','D00140','D00172');
+--select *from  delivery_data limit 10;
+--select city, avg(distance_km)from delivery_data group by city;
+--select count(city) from delivery_data WHERE city ='Johannesburg';
+--select count(city) from delivery_data where city ='Bloemfontein';
